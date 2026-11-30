@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Dev Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Web Dev <span>Quiz</span></h1>
+
+    <section id="start" class="box">
+      <p>Test your HTML, CSS, JavaScript and Node.js basics.</p>
+      <p>Best score: <strong id="best">0</strong></p>
+      <button class="primary" id="start-btn">Start quiz</button>
+    </section>
+
+    <section id="quiz" class="box" hidden>
+      <div class="bar"><div id="progress"></div></div>
+      <small id="counter"></small>
+      <h2 id="question"></h2>
+      <div id="answers"></div>
+      <button class="primary" id="next-btn" hidden>Next</button>
+    </section>
+
+    <section id="result" class="box" hidden>
+      <h2>Your score</h2>
+      <p class="score" id="score"></p>
+      <p id="message"></p>
+      <button class="primary" id="again-btn">Try again</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
